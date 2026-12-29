@@ -1,0 +1,15 @@
+{
+  "name": "trongtrd-english-journalism",
+  "description": "English Journalism skill by trongtrd",
+  "owner": {
+    "name": "trongtrd"
+  },
+  "plugins": [
+    {
+      "name": "english-journalism",
+      "source": "./",
+      "description": "Edit English drafts about Vietnam's policy or economy into newsletter articles, with the edits explained in Vietnamese",
+      "skills": ["./"]
+    }
+  ]
+}

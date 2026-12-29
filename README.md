@@ -15,7 +15,7 @@ Biến bản nháp tiếng Anh về chính sách và kinh tế Việt Nam thành
 | Nền tảng | Cách dùng |
 | --- | --- |
 | ChatGPT | Tải tệp hướng dẫn hợp nhất vào Project hoặc cuộc trò chuyện, rồi gửi prompt mẫu. |
-| Claude trên web/Desktop | Tải ZIP lên mục Skills và bật skill; có thể dùng tệp hướng dẫn trong chat nếu chưa có mục này. |
+| Claude trên web/Desktop | Thêm repository này qua **Add marketplace**, hoặc tải ZIP lên mục Skills và bật skill; có thể dùng tệp hướng dẫn trong chat nếu chưa có mục này. |
 | Claude Code | Giải nén thư mục skill vào `.claude/skills/`. |
 | Google Antigravity | Giải nén thư mục skill vào `.agents/skills/` của workspace. |
 | Codex | Giải nén thư mục skill vào `.agents/skills/` của dự án. |
@@ -42,6 +42,10 @@ hãy nói rõ để tôi đính kèm lại; không đoán nội dung của skill
 Đây là cách sử dụng qua tệp và hướng dẫn Project; không phải thao tác cài skill toàn cục vào ChatGPT. Xem [hướng dẫn Projects của OpenAI](https://help.openai.com/en/articles/10169521-projects-in-chatgpt).
 
 ### Claude: cài skill trên web/Desktop
+
+**Cách 1: thêm dưới dạng plugin.** Mở **Customize → Plugins → Add → Add marketplace**, nhập `trongtrd/english-journalism`, chọn **Sync** rồi thêm plugin `english-journalism`. Cách này tải cả repository, nhưng chỉ khai báo skill ở thư mục gốc.
+
+**Cách 2: tải ZIP lên.** Gói này chỉ chứa phần cần để dùng skill.
 
 1. Tải [english-journalism.zip](https://raw.githubusercontent.com/trongtrd/english-journalism/main/dist/english-journalism.zip).
 2. Mở **Customize → Skills**, chọn tải skill lên và chọn ZIP. Bật **Code execution and file creation** trong Settings → Capabilities nếu tài khoản yêu cầu.
